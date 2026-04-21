@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border:1px solid black;
+    width:29.17vw;
+    height: 20.49vw;
+    border-radius: 8px;
+}
+h1{
+    text-align: center;
+    padding: 13px;
+    font-family: "Roboto Slab", serif;
+}
+.head{
+   background-color: orange;
+   height:2.43vw;
+   width:29.17vw;
+   border-radius:8px ;
+}
