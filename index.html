@@ -1,22 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-    <script src="script.js"></script>   
-     
-    <div class="container">  
-         <div class="head">
+
+
+    <div class="container">
+        <div class="head">
 
         </div>
-        <div> 
-        <h1><b>Task Tracker</b></h1>
+        <div class="main">
+            <h1>Task Tracker</h1>
+            <img src="Images/sort_down.svg" id="sort">
+            <label class="mid">
+                <input type="text" id="task1">
+                <img src="Images/exit.svg" id="exit">
+            </label>
+            <div id="task-list"></div>
+            <div class="btn">
+                <div class="plus">
+                    <span class="icon">+</span>
+                </div>
+                <div class="add-text">Add</div>
+            </div>
+
+
+
         </div>
-       
+
     </div>
+    <script src="script.js"></script>
 </body>
+
 </html>
